@@ -23,6 +23,7 @@ export type OCRCode =
   | "spa"
   | "kaz"
   | "rus"
+  | "tha"
 
 export type OcrStatusEnum =
   | "UNKNOWN"
