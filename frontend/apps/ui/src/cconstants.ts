@@ -32,7 +32,8 @@ export const OCR_LANG: OCRLangType = {
   san: "संस्कृत",
   spa: "Español",
   kaz: "Қазақша",
-  rus: "Русский"
+  rus: "Русский",
+  tha: "Thai"
 }
 
 export const HIDDEN = {
