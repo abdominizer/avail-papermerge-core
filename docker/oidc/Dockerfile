@@ -82,6 +82,11 @@ COPY docker/oidc/core.js.tmpl ./
 
 RUN chmod +x /entrypoint.sh
 
+#add OCR thai language
+FROM papermerge/ocrworker:0.3.1
+# Add the required languages here
+RUN apt update && apt install -y tesseract-ocr-tha
+
 # Copy frontend build artifacts
 COPY --from=frontend_build /build/apps/ui/dist/ /usr/share/nginx/html/ui
 
