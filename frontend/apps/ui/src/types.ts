@@ -384,6 +384,7 @@ export type OCRCode =
   | "spa"
   | "kaz"
   | "rus"
+  | "tha"
 
 export type PageType = {
   id: string
